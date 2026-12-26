@@ -17,4 +17,4 @@ DeerWP không có bản dùng thử. Bạn xem [demo](https://demo.deerwp.com) t
 
 ## DeerWP có phải mã nguồn mở không?
 
-Không. Lõi DeerWP là phần mềm độc quyền, mã nguồn không công bố. Mã mẫu trong tổ chức GitHub này dùng giấy phép MIT. Các thành phần bên thứ ba trong DeerWP như Medusa, Next.js, Puck giữ giấy phép riêng của chúng.
+Không. Lõi DeerWP là phần mềm độc quyền. Người mua được bàn giao đủ source code của bản đã mua; source code không công bố công khai. Mã mẫu trong tổ chức GitHub này dùng giấy phép MIT. Các thành phần bên thứ ba trong DeerWP như Medusa, Next.js, Puck giữ giấy phép riêng của chúng.

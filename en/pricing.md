@@ -17,4 +17,4 @@ There is no free trial. You can use the [demo](https://demo.deerwp.com) before b
 
 ## Is DeerWP open source?
 
-No. The DeerWP core is proprietary and its source code is not published. The code examples in this GitHub organization are MIT-licensed. Third-party components inside DeerWP, including Medusa, Next.js and Puck, keep their own licences.
+No. The DeerWP core is proprietary. Buyers receive the full source code of the version they purchase; it is not published publicly. The code examples in this GitHub organization are MIT-licensed. Third-party components inside DeerWP, including Medusa, Next.js and Puck, keep their own licences.
